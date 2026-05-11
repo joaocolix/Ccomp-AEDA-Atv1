@@ -1,0 +1,59 @@
+?rvore inicial em ordem:
+5
+6
+7
+13
+17
+42
+48
+67
+78
+122
+
+Removendo n? folha: 7
+5
+6
+13
+17
+42
+48
+67
+78
+122
+
+Removendo n? com um filho: 13
+5
+6
+17
+42
+48
+67
+78
+122
+
+Removendo n? com dois filhos: 78
+5
+6
+17
+42
+48
+67
+122
+
+Percurso pr?-ordem:
+17
+5
+6
+122
+48
+42
+67
+
+Percurso p?s-ordem:
+6
+5
+42
+67
+48
+122
+17
